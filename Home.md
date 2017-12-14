@@ -7,7 +7,7 @@ REstate is a _portable state-flow_ system. It allows you to define a set of poss
 - Input - A value that signals a significant event that the system may act upon.
 - Transition - The act of moving between states in response to an input.
 - Guard - A precondition that must be satisfied for a transition to complete.
-- OnEntry - An action that can perform arbitrary operations when a particular state has be transitioned into.
+- OnEntry - An action that can perform arbitrary operations when a particular state has been transitioned into.
 - Schematic - A schematic is the definition of a _state-flow_ which contains a set of states and their transitions, OnEntryActions, and Guards as well as the initial state of the system.
 - Machine - An instance of a schematic that maintains state and can be interacted with by sending input.
 - Connector - A class that implements either `IEntryConnector` or `IGuardianConnector`, to provide either OnEntry or Guard capabilities respectively, to schematics and machines.
