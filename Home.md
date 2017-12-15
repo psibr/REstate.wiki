@@ -1,6 +1,6 @@
 ## Synopsis
 
-REstate is a _portable state-flow_ system. It allows you to define a set of possible states and what _input_ will cause the transition between any two states. Additionally, when it transitions into a given state, you can define an action that will execute arbitrary code.
+REstate is a _portable state-flow_ system. It allows you to define a set of possible states that a program can exist in and what _input_ will cause the transition between any two states. When it transitions into a given state, you can define an action that will execute arbitrary code. This can be used to build complex, but deterministic and predefined systems, such as workflow systems or distributed systems.
 
 ##  Glossary
 - State - A state is a value that represents a unique condition that the system is in at a given time.
