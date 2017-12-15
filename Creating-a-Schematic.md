@@ -73,7 +73,6 @@ var schematic = REstateHost.Agent
 
     .WithState("Created", state => state
         .AsInitialState())
-
     .WithState("Ready", state => state
         .WithTransitionFrom("Created", "log")
         .WithReentrance("log")
@@ -82,6 +81,5 @@ var schematic = REstateHost.Agent
             .WithSetting(
                 key: "messageFormat", 
                 value: "{schematicName}({machineId}) entered {state} on {input}. Message: {payload}")))
-
     .Build();
 ```
