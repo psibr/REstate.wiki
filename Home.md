@@ -13,7 +13,8 @@ REstate is a _portable state-flow_ system. It allows you to define a set of poss
 - Connector - A class that implements either `IEntryConnector` or `IGuardianConnector`, to provide either OnEntry or Guard capabilities respectively, to schematics and machines.
 - EventListener - A class that will be notified when a machine is created, a transition occurs, or a machine is deleted.
 - Repository - A class that provides the machine state and schematic storage.
-- Agent/Host - The entry-points for REstate to expose all other functionality. A REstate Host and Agent can and will likely be used interchangeably in conversation and documentation.
+- Agent - Contain almost all functionality for REstate, an agent determines where functionality is executed. (the local or a remote server if using REstate.Remote) the default Agent (`REstateHost.Agent`) is equivalent to `REstateHost.Agent.AsLocal()`, but can be configured to be `REstateHost.Agent.AsRemote()` with the REstate.Remote package.
+- REstateHost - The entry-point for REstate to expose agents. A REstate Host is the application from which the code is being called.
 
 ## How is it portable
 REstate maintains portability by keeping the definitions serializable and referencing _connectors_, which provide the actions for the state, by name rather than a direct C# reference to a Lambda or similar construct. This means a REstate Machine can execute anywhere, as long as all systems that intend to execute the code have the connectors as well. This can be done by all agents using the same repository, or by utilizing the REstate.Remote plugin.
