@@ -14,6 +14,6 @@ REstate is a _portable state-flow_ system. It allows you to define a set of poss
 - EventListener - A class that will be notified when a machine is created, a transition occurs, or a machine is deleted.
 - Repository - A class that provides the machine state and schematic storage.
 
-## How is it portable
+## Portability
 REstate maintains portability by keeping the definitions serializable and referencing _connectors_, which provide the actions for the state, by name rather than a direct C# reference to a Lambda or similar construct. This means a REstate Machine can execute anywhere, as long as all systems that intend to execute the code have the connectors as well. This can be done by all agents using the same repository, or by utilizing the REstate.Remote plugin.
 
