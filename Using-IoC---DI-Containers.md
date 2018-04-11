@@ -8,6 +8,6 @@ When you provide REstate a Container, it will register all of its default bindin
 Finally, any component or dependency registered in the Container can be constructor injected into any REstate component such as an Action or Precondition.
 
 ## Third-party support
-- Ninject
+- [[Ninject|Using-Ninject-with-REstate]]
 
 
